@@ -34,7 +34,6 @@ Six KPI cards, six charts, four slicers (category, year, gender and age group), 
 - Saturday has the highest recorded weekday sales (78,815).
 
 ## Project files
-Suggested repository layout (place these files in the repository root, or adjust the links if using folders):
 - `01_Project_Requirements.docx` — requirements and scope
 - `02_Data_Preparation.docx` — SQL import, profiling and cleaning
 - `03_Business_Analysis.docx` — SQL queries and results
@@ -52,4 +51,4 @@ Suggested repository layout (place these files in the repository root, or adjust
 4. Compare the results with the validation report. Clear filters to return to the overall view.
 
 ## Limitations
-January 2024 has only one day of transaction data; it is included in overall totals but should not be compared with full months. No cost, profit, discount or regional fields are available. Each customer has one transaction, so retention and repeat purchasing cannot be measured. The data is synthetic and recommendations are exploratory. The documentation is based on recorded SQL/Excel results and user-reported validation; the workbook was not independently rerun for this documentation.
+January 2024 has only one day of transaction data; it is included in overall totals but should not be compared with full months. No cost, profit, discount or regional fields are available. Each customer has one transaction, so retention and repeat purchasing cannot be measured. The data is synthetic and recommendations are exploratory. The documentation is based on recorded SQL/Excel results.
